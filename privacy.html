@@ -72,7 +72,7 @@
   <header>
     <h1>Privacy policy</h1>
   </header>
-  <p class="meta">Signee: College Football Coach for iOS and Android &middot; Last updated 10 November 2026 (error reports added)</p>
+  <p class="meta">Signee: College Football Coach for iOS and Android &middot; Last updated 7 December 2026 (install source app and phone model in messages)</p>
   <p class="meta">Publisher: Vibalyze O&Uuml;, J&auml;rvevana tee 9, 11314 Tallinn, Estonia (registry code 17240903) &middot; Contact: <a href="mailto:vibalyze@zohomail.eu">vibalyze@zohomail.eu</a></p>
 
   <div class="lede">
@@ -119,6 +119,9 @@
     <li><strong>Turn it off</strong> any time: in the game, tap the gear on
     the week screen and switch off &ldquo;Share anonymous stats&rdquo;. Off
     deletes the events still waiting and nothing more is sent.</li>
+    <li>In the EU, the EEA, the UK and Switzerland the game says so when you
+    first open it, with a &ldquo;Turn off&rdquo; button, and records and sends
+    nothing until you answer.</li>
   </ul>
 
   <p><strong>Anonymous error reports.</strong> If the game hits a software
@@ -142,7 +145,8 @@
   link, the statistics note which kind of link it was (for example the
   campaign name in it), never the full link. On Android the game reads once
   which store campaign the install came from (Google Play&rsquo;s install
-  referrer: campaign names only, never an ad click ID). On iPhone the game
+  referrer: campaign names only, never an ad click ID) and which app
+  installed it (for example Google Play: a package name only). On iPhone the game
   tells iOS how far an install got (for example &ldquo;finished the
   intro&rdquo;) so Apple&rsquo;s SKAdNetwork can report anonymous,
   aggregated campaign results; Apple sends those reports, which contain
@@ -150,7 +154,8 @@
 
   <p><strong>&ldquo;Write to us&rdquo;.</strong> If you send us a message from
   the game&rsquo;s settings, we receive the message, its type (bug, idea or
-  other), the app and system details above, the install ID (so we can match
+  other), the app and system details above, your phone&rsquo;s model (for
+  example &ldquo;iPhone15,2&rdquo;), the install ID (so we can match
   a bug to what happened), and your email address only if you choose to give
   one so we can reply. Messages are kept for 24 months. This works even when
   statistics are off, because you send it on purpose.</p>
@@ -179,9 +184,11 @@
   <p>Small files in the app&rsquo;s support folder hold the random install
   ID, your statistics on/off choice, the events waiting to be sent, and when
   the game last offered the rating prompt (<code>review.json</code>), so that
-  it does not ask too often. If you turned the daily reminder on, its setting
-  is stored too; the reminder is scheduled on the phone and nothing about it
-  is sent.</p>
+  it does not ask too often. The daily reminder&rsquo;s on/off setting and
+  the hours you usually play (which set its time) are stored too, with
+  when the scheduled reminders are due; the reminder is scheduled on the
+  phone. The anonymous statistics count only whether it was turned on or
+  off, how many reminders came due and whether a reminder opened the game.</p>
 
   <h3>Device backups</h3>
 
